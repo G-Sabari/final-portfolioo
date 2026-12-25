@@ -16,7 +16,8 @@ const server = http.createServer((req, res) => {
     '.png': 'image/png',
     '.jpg': 'image/jpeg',
     '.jpeg': 'image/jpeg',
-    '.svg': 'image/svg+xml'
+    '.svg': 'image/svg+xml',
+    '.pdf': 'application/pdf'
   };
   fs.readFile(file, (err, data) => {
     if (err) {
